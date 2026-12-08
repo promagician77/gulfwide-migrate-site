@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Standardizing five live node sheets without losing a cell</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="app.css">
+<script type="module" src="js/app.mjs"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <p class="kicker">Worked sample for a Smartsheet Gulfwide Dashboard: the data-integration step. Fictional node sheets.</p>
+  <h1>Changing five live node sheets without losing a cell</h1>
+  <p class="lede">Standardizing means renaming and retyping columns and converting hundreds of cells in sheets the node teams edit every day. This runner does it through the Smartsheet API: backup first, one request at a time, a node lead's edit is never overwritten, a stopped run finishes on the next try, and every cell is checked at the end.</p>
+</header>
+<nav class="tabs" aria-label="Sections">
+  <div role="tablist" aria-label="Sections">
+    <button role="tab" id="t-run" aria-controls="p-run" aria-selected="true">Run</button>
+    <button role="tab" id="t-plan" aria-controls="p-plan" aria-selected="false" tabindex="-1">Plan</button>
+    <button role="tab" id="t-diff" aria-controls="p-diff" aria-selected="false" tabindex="-1">Before and after</button>
+    <button role="tab" id="t-drills" aria-controls="p-drills" aria-selected="false" tabindex="-1">Drills</button>
+    <button role="tab" id="t-rules" aria-controls="p-rules" aria-selected="false" tabindex="-1">Safety rules</button>
+    <button role="tab" id="t-measured" aria-controls="p-measured" aria-selected="false" tabindex="-1">Measured</button>
+  </div>
+</nav>
+<main id="main">
+  <section role="tabpanel" id="p-run" aria-labelledby="t-run" tabindex="0"></section>
+  <section role="tabpanel" id="p-plan" aria-labelledby="t-plan" tabindex="0" hidden></section>
+  <section role="tabpanel" id="p-diff" aria-labelledby="t-diff" tabindex="0" hidden></section>
+  <section role="tabpanel" id="p-drills" aria-labelledby="t-drills" tabindex="0" hidden></section>
+  <section role="tabpanel" id="p-rules" aria-labelledby="t-rules" tabindex="0" hidden></section>
+  <section role="tabpanel" id="p-measured" aria-labelledby="t-measured" tabindex="0" hidden></section>
+</main>
+<div id="live" class="sr" aria-live="polite"></div>
+<footer class="foot">
+  <p>Fictional node sheets, projects and people. The runner ran against a local stand-in for the Smartsheet API, not a real account.</p>
+  <p>Prepared by Santiago</p>
+</footer>
+</body>
+</html>
